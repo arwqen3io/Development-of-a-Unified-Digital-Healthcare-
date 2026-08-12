@@ -1,0 +1,145 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="zMlJhWaEUlRnZIkB3_OK">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-3" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Start" vertex="1">
+          <mxGeometry height="90" width="140" x="260" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-5" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-2" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;font size=&quot;1&quot;&gt;Enrollment procedure&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="175" x="242.5" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-11" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-18" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-4" parent="1" style="whiteSpace=wrap;html=1;" value="Maintain" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-13" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-15" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-10" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="80" width="80" x="290" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-24" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="790" />
+              <mxPoint x="340" y="880" />
+              <mxPoint x="130" y="880" />
+            </Array>
+            <mxPoint x="330" y="800" as="sourcePoint" />
+            <mxPoint x="130" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-52" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="760" />
+              <mxPoint x="880" y="370" />
+            </Array>
+            <mxPoint x="420" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-12" parent="1" style="whiteSpace=wrap;html=1;" value="Active procedure" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-19" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="co09Mpl1PJkr3gSOhDL0-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-14" parent="1" style="whiteSpace=wrap;html=1;" value="Reminder" vertex="1">
+          <mxGeometry height="60" width="120" x="410" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-16" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="BILLING&amp;nbsp; PROCESS&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;This is online a one time procedure to keep the system running&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="180" x="530" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-17" parent="1" style="whiteSpace=wrap;html=1;" value="Point of contact&lt;div&gt;- Email&lt;/div&gt;&lt;div&gt;- Call&amp;nbsp;&lt;/div&gt;&lt;div&gt;- Message&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-54" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-53" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-23" parent="1" style="whiteSpace=wrap;html=1;" value="Member ID card&lt;div&gt;EFT&lt;/div&gt;&lt;div&gt;QR code&lt;/div&gt;&lt;div&gt;Biometrics ID&lt;/div&gt;&lt;div&gt;Phone registration&lt;/div&gt;&lt;div&gt;DOB&amp;nbsp;&lt;/div&gt;&lt;div&gt;Name&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="220" x="-260" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-28" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="co09Mpl1PJkr3gSOhDL0-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-31" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-25" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="If a patient / is admitted without any credentials, such as ID, or Point of contact?" vertex="1">
+          <mxGeometry height="140" width="170" x="39" y="695" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-37" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-30" parent="1" style="whiteSpace=wrap;html=1;" value="No record was found in the system&amp;nbsp;&lt;br&gt;&lt;br&gt;Still be admit / once procedure is done" vertex="1">
+          <mxGeometry height="80" width="156" x="46" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-39" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-45" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-36" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="ask if proceed with the account creation" vertex="1">
+          <mxGeometry height="110" width="136" x="56" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-41" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-40" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-38" parent="1" style="whiteSpace=wrap;html=1;" value="PT decides - input reasons" vertex="1">
+          <mxGeometry height="60" width="120" x="64" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-40" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="End" vertex="1">
+          <mxGeometry height="80" width="80" x="84" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-44" parent="1" style="whiteSpace=wrap;html=1;" value="Introduction to the system" vertex="1">
+          <mxGeometry height="60" width="120" x="-200" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-46" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.545;entryY=0.038;entryDx=0;entryDy=0;entryPerimeter=0;" target="co09Mpl1PJkr3gSOhDL0-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-51" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-140" y="1100" />
+              <mxPoint x="480" y="1100" />
+            </Array>
+            <mxPoint x="-120" y="1100.037037037037" as="sourcePoint" />
+            <mxPoint x="480" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-49" parent="1" style="whiteSpace=wrap;html=1;" value="Reminder of usage and how it can be use" vertex="1">
+          <mxGeometry height="130" width="220" x="-350" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-55" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-58" edge="1" parent="1" source="co09Mpl1PJkr3gSOhDL0-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="co09Mpl1PJkr3gSOhDL0-57" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-53" parent="1" style="whiteSpace=wrap;html=1;" value="Patients show Information in the data&lt;br&gt;&lt;br&gt;Philhealtd ID card&lt;div&gt;Basic information&lt;/div&gt;&lt;div&gt;Admitted history&lt;/div&gt;&lt;div&gt;Medication&lt;/div&gt;&lt;div&gt;Active diagnos&lt;/div&gt;&lt;div&gt;Allergy&lt;/div&gt;&lt;div&gt;Point of contact - person to be contactz&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="220" x="-520" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="co09Mpl1PJkr3gSOhDL0-57" parent="1" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="220" x="-820" y="780" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
